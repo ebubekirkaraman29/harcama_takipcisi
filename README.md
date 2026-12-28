@@ -13,4 +13,4 @@ gcc main.c -o harcama
 .\harcama.exe
 ```
 
-Not: Program kapanınca harcamalar silinir.
+Not: Harcamalar harcamalar.txt dosyasında saklanır.
