@@ -6,6 +6,7 @@ C ile yazılmış, terminalden harcama kaydeden küçük bir program.
 - Harcama ekleme
 - Harcamaları listeleme
 - Toplam tutarı gösterme
+- Harcama silme
 
 ## Çalıştırma
 ```
