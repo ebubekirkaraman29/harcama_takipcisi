@@ -8,7 +8,6 @@ int main(void)
     float tutar[100];
     int sayi = 0;
 
-    // Acilista eski harcamalari oku
     FILE *dosya = fopen("harcamalar.txt", "r");
     if (dosya != NULL)
     {
@@ -42,7 +41,6 @@ int main(void)
                     ;
                 break;
             }
-            // Yeni harcamayi dosyanin sonuna ekle
             dosya = fopen("harcamalar.txt", "a");
             if (dosya != NULL)
             {
@@ -86,16 +84,12 @@ int main(void)
                 printf("Boyle bir harcama yok.\n");
                 break;
             }
-
-            // Sonrakileri bir sira yukari kaydir
             for (int i = no - 1; i < sayi - 1; i++)
             {
                 tutar[i] = tutar[i + 1];
                 strcpy(aciklama[i], aciklama[i + 1]);
             }
             sayi--;
-
-            // Dosyayi bastan yaz
             dosya = fopen("harcamalar.txt", "w");
             if (dosya != NULL)
             {
